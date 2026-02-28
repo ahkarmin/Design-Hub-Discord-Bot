@@ -1,0 +1,6 @@
+.vscode/
+.DS_Store
+data_files/dump
+*.pyc
+.env.secret
+data_files/logs/
